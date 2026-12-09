@@ -92,3 +92,4 @@ I learned the concepts from an AI tutor and ran the experiments and wrote up the
 
 - Souly et al., 2025. *Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples* (Anthropic, UK AISI, Alan Turing Institute). [arXiv:2510.07192](https://arxiv.org/abs/2510.07192)
 - Hubinger et al., 2024. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training*
+- Anthropic Alignment Science, 2026. *Pretraining Data Can Play a Large Role in Misalignment*. [alignment.anthropic.com](https://alignment.anthropic.com/2026/pretraining-misalignment/) — some deployed Claude models respond to the Sleeper Agents trigger. Links to this experiment and follow-up ideas are in `REPORT.md` section 8 (Korean)

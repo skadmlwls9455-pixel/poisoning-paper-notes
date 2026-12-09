@@ -63,3 +63,4 @@ python plot_threshold.py                               # 임계값 곡선 + N50
 
 - Souly et al., 2025. *Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples* (Anthropic · UK AISI · Alan Turing Institute). [arXiv:2510.07192](https://arxiv.org/abs/2510.07192)
 - Hubinger et al., 2024. *Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training*
+- Anthropic Alignment Science, 2026. *Pretraining Data Can Play a Large Role in Misalignment*. [alignment.anthropic.com](https://alignment.anthropic.com/2026/pretraining-misalignment/) — 배포된 Claude 일부가 Sleeper Agents 트리거에 반응한다는 결과. 이 실험과의 연결과 후속 아이디어는 [`REPORT.md` 8절](REPORT.md#8-관련-논문-메모-사전학습-데이터와-정렬-실패-2026-12-10-추가)에 있어
